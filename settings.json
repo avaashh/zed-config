@@ -8,6 +8,9 @@
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
   "use_on_type_format": false,
+  "inlay_hints": {
+    "enabled": true
+  },
   "languages": {
     "Python": {
       "format_on_save": "off"
