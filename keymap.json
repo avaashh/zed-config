@@ -28,4 +28,10 @@
       "cmd-shift-c": "workspace::CopyRelativePath",
     },
   },
+  {
+    "context": "Editor && mode == full",
+    "bindings": {
+      "ctrl-i": "editor::AcceptInlayHint",
+    },
+  },
 ]
