@@ -94,7 +94,7 @@
   "idleCompaction": "onReturn",
   "snoozeLimitedThreads": true,
   "sidebarAutoSettleKeepPullRequests": true,
-  "environmentIcon": "server",
+  "environmentIcon": "mac-studio",
   "addProjectBaseDirectory": "~/Desktop/Projects",
   "textGenerationModelSelection": {
     "instanceId": "claudeAgent",
