@@ -112,6 +112,7 @@
   "sidebarAutoSettleAfterDays": 7,
   "idleCompaction": "onReturn",
   "snoozeLimitedThreads": true,
+  "autoResumeLimitedThreads": true,
   "sidebarAutoSettleKeepPullRequests": true,
   "environmentIcon": "mac-studio",
   "addProjectBaseDirectory": "~/Desktop/Projects",
