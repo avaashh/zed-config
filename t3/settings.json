@@ -109,7 +109,7 @@
     "model": "anthropic/claude-opus-5-5"
   },
   "projectSettingsFolded": true,
-  "sidebarAutoSettleAfterDays": 7,
+  "sidebarAutoSettleAfterDays": null,
   "idleCompaction": "onReturn",
   "snoozeLimitedThreads": true,
   "autoResumeLimitedThreads": true,
